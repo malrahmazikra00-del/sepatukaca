@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxury Shoes</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #111;
+      color: #fff;
+    }
+
+    header {
+      background: #000;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #333;
+    }
+
+    header h1 {
+      color: gold;
+      margin: 0;
+    }
+
+    nav a {
+      color: #fff;
+      margin-left: 20px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: gold;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(to right, #000, #222);
+    }
+
+    .hero h2 {
+      font-size: 40px;
+      color: gold;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 30px;
+    }
+
+    .card {
+      background: #1a1a1a;
+      margin: 15px;
+      padding: 20px;
+      border-radius: 10px;
+      width: 250px;
+      text-align: center;
+      transition: 0.3s;
+      box-shadow: 0 0 15px rgba(255, 215, 0, 0.2);
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .price {
+      color: gold;
+      font-size: 20px;
+      margin: 10px 0;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 15px;
+      margin-top: 10px;
+      background: gold;
+      color: #000;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #fff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      border-top: 1px solid #333;
+      background: #000;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Luxury Shoes</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Sepatu Premium Elegan</h2>
+  <p>Tampil percaya diri dengan gaya mewah</p>
+</section>
+
+<section class="container">
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff" alt="Sepatu 1">
+    <h3>Elegant Black</h3>
+    <p class="price">Rp 450.000</p>
+    <a class="btn" href="" target="_blank">Beli via WA</a>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77" alt="Sepatu 2">
+    <h3>White Premium</h3>
+    <p class="price">Rp 500.000</p>
+    <a class="btn" href="" target="_blank">Beli via WA</a>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1519741497674-611481863552" alt="Sepatu 3">
+    <h3>Sport Luxury</h3>
+    <p class="price">Rp 550.000</p>
+    <a class="btn" href="" target="_blank">Beli via WA</a>
+  </div>
+</section>
+
+<footer id="kontak">
+  <h3>Kontak Kami</h3>
+  <p>WhatsApp: 0812-3456-7890</p>
+  <p>Email: luxuryshoes@email.com</p>
+  <p>© 2026 Luxury Shoes</p>
+</footer>
+
+</body>
+</html>
